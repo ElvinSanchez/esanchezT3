@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="esanchezT3.Views.vUno"
+             Title="vUno">
+    
+    <!--ESTILOS IMPLICITOS-->
+    <ContentPage.Resources>
+        <Style TargetType="Label">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="TextColor" Value="IndianRed"/>
+        </Style>
+
+        <Style TargetType="Entry">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="BackgroundColor" Value="LightGray"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="TextColor" Value="Beige"/>
+            <Setter Property="BackgroundColor" Value="DarkOrange"/>
+        </Style>
+
+        <Style TargetType="DatePicker">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="BackgroundColor" Value="LightGray"/>
+        </Style>
+
+        <Style TargetType="Picker">
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="TextColor" Value="IndianRed"/>
+        </Style>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="20"
+        Spacing="20">
+            
+            <Image
+                Source="uisrael.jpg"
+                WidthRequest="300">
+            </Image>
+
+           <Label
+               Text="Universidad Tecnologica Israel"
+               VerticalOptions="Center"
+               HorizontalOptions="Center">               
+           </Label>
+
+            <Label
+                Text="TALLER SEMANA 3"
+                VerticalOptions="Center"
+                HorizontalOptions="Center">
+            </Label>
+            
+            <Label
+                Text="Registro"
+                VerticalOptions="Start"
+                HorizontalOptions="Start">
+            </Label>
+
+            <Grid
+                RowSpacing="20">
+
+                <!--FILAS-->
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <!--COLUMNAS-->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+
+                <Picker
+                    Grid.Row="0" Grid.Column="0"
+                    x:Name="pkIdentificacion"
+                    Title="Seleccione Identificación"
+                    SelectedIndexChanged="pkIdentificacion_SelectedIndexChanged">
+                    <Picker.Items>
+                        <x:String>CEDULA</x:String>
+                        <x:String>RUC</x:String>
+                        <x:String>PASAPORTE</x:String>
+                    </Picker.Items>
+                </Picker>
+
+                <Entry
+                    Grid.Row="0" Grid.Column="1"
+                    x:Name="txtId"
+                    Placeholder="Ingrese la Identificacion"
+                    TextChanged="txtId_TextChanged">
+                </Entry>
+
+                <Label
+                    Grid.Row="1" Grid.Column="0"
+                    Text="Nombres:">                    
+                </Label>
+
+                <Entry
+                    Grid.Row="1" Grid.Column="1"
+                    x:Name="txtNombre"
+                    Placeholder="Ingrese sus Nombres">
+                </Entry>
+
+                <Label
+                    Grid.Row="2" Grid.Column="0"
+                    Text="Apellidos:">                    
+                </Label>
+
+                <Entry
+                    Grid.Row="2" Grid.Column="1"
+                    x:Name="txtApellido"
+                    Placeholder="Ingrese sus Apellidos">
+                </Entry>
+
+                <Label
+                    Grid.Row="3" Grid.Column="0"
+                    Text="Fecha:">
+                </Label>
+
+                <DatePicker
+                    Grid.Row="3" Grid.Column="1"
+                    x:Name="dtFecha">                    
+                </DatePicker>
+
+                <Label
+                    Grid.Row="4" Grid.Column="0"
+                    Text="Correo:">
+                </Label>
+
+                <Entry
+                    Grid.Row="4" Grid.Column="1"
+                    x:Name="txtCorreo"
+                    Keyboard="Email"
+                    Placeholder="Ingrese su correo electronico">
+                </Entry>
+
+                <Label
+                    Grid.Row="5" Grid.Column="0"
+                    Text="Salario:">
+                </Label>
+
+                <Entry
+                    Grid.Row="5" Grid.Column="1"
+                    x:Name="txtSalario"
+                    Keyboard="Numeric"
+                    Placeholder="Ingrese su Sueldo">
+                </Entry>
+            </Grid>
+
+            <Button
+                x:Name="btnGuardar"
+                Text="GUARDAR y CALCULAR"
+                Clicked="btnGuardar_Clicked">                
+            </Button>
+        
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

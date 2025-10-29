@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="esanchezT3.Views.vDos"
+             Title="vDos">
+
+    <!--ESTILOS EXPLICITOS-->
+    <ContentPage.Resources>
+        <Style
+            x:Key="estiloLabel"
+            TargetType="Label">
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="TextColor" Value="DarkBlue"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+        </Style>
+
+        <Style
+     x:Key="estiloButton"
+     TargetType="Button">
+            <Setter Property="BackgroundColor" Value="DarkOrange"/>
+            <Setter Property="TextColor" Value="Beige"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="FontSize" Value="20"/>
+        </Style>
+    </ContentPage.Resources>
+
+    <ScrollView>
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="20">
+
+            <Image
+                Source="uisrael.jpg"
+                WidthRequest="300">                
+            </Image>
+
+            <Label
+                Text="Universidad Tecnologica Israel"
+                Style="{StaticResource estiloLabel}"
+                VerticalOptions="Center"
+                HorizontalOptions="Center">
+            </Label>
+
+            <Label
+                Text="TALLER SEMANA 3"
+                Style="{StaticResource estiloLabel}"
+                VerticalOptions="Center"
+                HorizontalOptions="Center">
+            </Label>
+
+            <Label
+                x:Name="lblIdentificacion"
+                Style="{StaticResource estiloLabel}">
+                
+                
+            </Label>
+
+            <Label
+                x:Name="lblNombre"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Label
+                x:Name="lblApellido"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Label
+                x:Name="lblFecha"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Label
+                x:Name="lblCorreo"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Label
+                x:Name="lblSalario"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Label
+                x:Name="lblAporteIESS"
+                Style="{StaticResource estiloLabel}">                
+            </Label>
+
+            <Button
+                x:Name="btnExportar"
+                Style="{StaticResource estiloButton}"
+                Text="EXPORTAR ARCHIVO"
+                Clicked="btnExportar_Clicked">                
+            </Button>
+        
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
